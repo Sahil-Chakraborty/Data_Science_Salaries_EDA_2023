@@ -35,17 +35,17 @@ The analysis reveals insights about:
 ## 📊 Key Charts
 
 ### 1️⃣ Top Job Titles by Median Salary
-![Top Job Titles by Median Salary](/chart1_top_job_titles.png)
+![Top Job Titles by Median Salary](images/chart1.png)
 
 ---
 
 ### 2️⃣ Number of postings for each job title (more demand = growth potential).
-![Demand vs Salary](chart1_top_job_postings.png)
+![Demand vs Salary](images/chart2.png)
 
 ---
 
 ### 3️⃣ TOP JOB TITLES BY LOCATIONS AND SALARY
-![Salary by Country](chart1_top_job_titles_by_location.png)
+![Salary by Country](images/chart3.png)
 
 ---
 
