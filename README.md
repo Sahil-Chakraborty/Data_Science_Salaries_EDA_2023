@@ -50,10 +50,14 @@ The analysis reveals insights about:
 ---
 
 ## 📝 Insights
-- **Machine Learning Engineer**, **Data Architect**, and **Cloud Data Engineer** are the top-paying roles in 2023.
-- **Data Engineer** and **Data Scientist** have the highest demand, making them stable growth roles.
-- USA, Switzerland, and select EU countries offer **significant salary premiums**.
-- Roles combining high salary and demand will remain **hot in the next 2–3 years**.
+- **High-Paying Roles**:  
+  `Data Analytics Lead`, `Data Science Tech Lead`, and `Cloud Data Engineer` show the **highest median salaries**, positioning them as premium roles in the data industry.  
+
+- **Demand Indicator**:  
+  `Data Engineer`, `Data Scientist`, `Data Analyst`, and `Machine Learning Engineer` appear **most frequently in job postings**, indicating strong and sustained market demand.  
+
+- **Location Premiums**:  
+  Regions like **USA**, **India**, **Israel**, and **Japan** consistently offer **higher median salaries** for these roles, showing the value of location in compensation.  
 
 ---
 
@@ -65,13 +69,25 @@ The analysis reveals insights about:
   - Groupby aggregations
   - Statistical summaries
 - **Visualization**
-  - Bar charts, grouped charts, distribution plots
+  - Bar charts
 
 ---
 
 ## 📈 Conclusion
-Data-focused roles remain high-paying with strong demand in specific regions.  
-Professionals investing in **Machine Learning, Cloud Data Engineering, and Advanced Analytics** can expect significant growth over the next few years.
+**Based on the 2023 dataset:**
+
+- **High-Paying Roles**:  
+  Job titles like `Data Analytics Lead`, `Data Science Tech Lead`, and `Cloud Data Engineer` show the **highest median salaries**, making them premium roles in the data industry.  
+
+- **Demand Indicator**:  
+  Roles such as `Data Engineer`, `Data Scientist`, `Data Analyst`, and `Machine Learning Engineer` appear **most frequently in postings**, indicating strong and sustained market demand.  
+
+- **Location Premiums**:  
+  Regions like **US**, **India**, **Israel**, and **Japan** consistently offer **higher median salaries** for these roles, highlighting the impact of location on compensation.  
+
+- **Overall Outlook (Next 2–3 Years)**:  
+  Roles that combine **high salaries with strong demand**—especially in premium salary locations—are likely to maintain or grow in value.  
+  Professionals who **upskill in Data Engineering, Advanced Data Analytics, Machine Learning Engineering, and Cloud Data Engineering** will see the **strongest career growth potential**.
 
 ---
 
